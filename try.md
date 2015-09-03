@@ -1,1 +1,1 @@
-how is **life**? [jw.org]
+how is **life**? [jw.org](http://jw.org)
