@@ -1,0 +1,1 @@
+Yes it compiled but couldn't run. The error message is: Main method not found in class Empty.
