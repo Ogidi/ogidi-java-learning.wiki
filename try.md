@@ -1,1 +1,1 @@
-how is **life**? [jw.org](http://jw.org)
+how is **life**? [jw.org](http://jw.org). **This text will be bold**. __this text ill be BOLD__. *italics*. _ITALICS_.
