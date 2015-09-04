@@ -14,6 +14,9 @@ how is **life**? [jw.org](http://jw.org). **This text will be bold**. __this tex
 
 [Github](http://github.com)
 
+I think you should use an
+`<addr>` element here instead.
+
 As Kanye West said:
 
 > We're living the future so
