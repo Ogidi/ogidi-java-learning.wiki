@@ -52,5 +52,6 @@ ogidi@mention
 lorenzo@mention
 
 ~~this~~
+<del>delete</del>
 
 http://www.github.com/
