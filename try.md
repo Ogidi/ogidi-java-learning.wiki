@@ -50,3 +50,7 @@ mojombo/github-flavored-markdown#1
 
 ogidi@mention
 lorenzo@mention
+
+~~this~~
+
+http://www.github.com/
