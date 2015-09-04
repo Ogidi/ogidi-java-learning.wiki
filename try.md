@@ -13,3 +13,8 @@ how is **life**? [jw.org](http://jw.org). **This text will be bold**. __this tex
  * Esi
 
 [Github](http://github.com)
+
+As Kanye West said:
+
+> We're living the future so
+> the present is our past.
