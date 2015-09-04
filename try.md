@@ -6,3 +6,8 @@ how is **life**? [jw.org](http://jw.org). **This text will be bold**. __this tex
 * Dad
  * Son
  * Daughter
+
+1. Kofi
+ * Kwame
+2. Kwao
+ * Esi
