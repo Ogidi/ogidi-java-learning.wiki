@@ -13,4 +13,3 @@ how is **life**? [jw.org](http://jw.org). **This text will be bold**. __this tex
  * Esi
 
 ![GitHub Logo](C:/git-java/report.png)
-Format: ![Alt Text](url)
