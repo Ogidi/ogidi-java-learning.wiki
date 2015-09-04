@@ -12,4 +12,4 @@ how is **life**? [jw.org](http://jw.org). **This text will be bold**. __this tex
 2. Kwao
  * Esi
 
-![GitHub Logo](C:/git-java/report.png)
+![GitHub Logo](C:\git-java/report.png)
