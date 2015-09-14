@@ -8,7 +8,7 @@ Diefferent|No|-
 From this analysis, it clear that file containing java classes should have the same name as the java class.
 
 
-                                         Valid Class Names
+                                        #  Valid Class Names
                                          -----------------
 Class Name           |Compilation|Reason
 ---------------------|-----------|------
