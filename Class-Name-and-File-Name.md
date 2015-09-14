@@ -9,7 +9,6 @@ From this analysis, it clear that file containing java classes should have the s
 
 
 # Valid Class Names <h1>
-
 Class Name           |Compilation|                 Reason
 ---------------------|-----------|------------------------------------------
 1. T                 |   Yes     |
