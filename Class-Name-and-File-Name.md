@@ -8,9 +8,8 @@ Diefferent|No|-
 From this analysis, it clear that file containing java classes should have the same name as the java class.
 
 
-               # Valid Class Names <h1>
-# This is an <h1> tag
-               -----------------
+# Valid Class Names <h1> tag
+
 Class Name           |Compilation|                 Reason
 ---------------------|-----------|------------------------------------------
 1. T                 |   Yes     |
