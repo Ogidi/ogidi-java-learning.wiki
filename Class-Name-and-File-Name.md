@@ -21,9 +21,9 @@ Class Name           |Compilation|                 Reason
 7. $Account          |   Yes     |
 8. Account$          |   Yes     |
 9. Test.Case         |   No      | The dot (.) sign is not to be part of Class and File names
-10. &Car             |   No      | The ampersand (&) sign is used along with external or internal command
-11. Em@il            |           |
-12. #Set             |           |
+10. &Car             |   No      | The ampersand (&) sign is used along with external or internal command and also operable or batch files.
+11. Em@il            |   No      | The at (@) sign is not allowed in File and Class names
+12. #Set             |   No      | The hash (#) sign is not allowed in File and Class names
 13. North-West       |           |
 14.                  |           |
 15. Object           |           |
