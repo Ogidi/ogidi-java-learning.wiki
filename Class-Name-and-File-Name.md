@@ -10,18 +10,18 @@ From this analysis, it clear that file containing java classes should have the s
 
                Valid Class Names
                -----------------
-Class Name           |Compilation|Reason
----------------------|-----------|------
-1. T                 |           |
-2. cat               |           |
-3. 4G                |           |
-4. _Basket           |           |
-5. Play-Ground       |           |
-6. *                 |           |
-7. $Account          |           |
-8. Account$          |           |
-9. Test.Case         |           |
-10. &Car             |           |
+Class Name           |Compilation|                 Reason
+---------------------|-----------|------------------------------------------
+1. T                 |   Yes     |
+2. cat               |   Yes     |
+3. 4G                |   No      | Class and File names begins with a number
+4. _Basket           |   Yes     |
+5. Play-Ground       |   No      | The dash or minus (-) sign is not allowed in class and File names
+6. *                 |   No      | It is not allowed to create files with name ' * '.
+7. $Account          |   Yes     |
+8. Account$          |   Yes     |
+9. Test.Case         |   No      | The dot (.) sign is not to be part of Class and File names
+10. &Car             |   No      | The ampersand (&) sign is used along with external or internal command and also operable or batch files.
 11. Em@il            |           |
 12. #Set             |           |
 13. North-West       |           |
